@@ -1,0 +1,11 @@
+# Pre-registered 2026-11-28 04:26, BEFORE runs of 28672 and 32768 (coordinator, cloud).
+# Side predictions (refit models from predictions_v2.txt, unchanged) plus a residue-class persistence prediction.
+#  n      class(n mod 24)  A: free const 0.416846  B: 5/12 + c*sqrt(n)  persistence (class offset as at 17600-24576)
+#  28672  16               11952.48 -> 11952       11951.40 -> 11952?     5n/12 + 3.333 = 11950
+#  32768   8               13659.88 -> 13660       13658.41 -> 13658      5n/12 + 4.667 = 13658
+# 32768 is the discriminating size: A says 13660, B and persistence say 13658. 28672 hardly discriminates (A/B both ~11952; persistence 11950).
+#
+# k1 (contact ratio), from the fit k_inf - a/n with k_inf = 0.58332 (7/12-like) and a fixed by k1(24576) = 0.58299:
+#  28672: ~0.58304    32768: ~0.58307   (rising)
+# Alternative (levels off near 0.5830): k1 ~ 0.58299-0.58300 at both.
+# Per-size scatter ~0.0003, so a single size cannot separate these; record honestly.

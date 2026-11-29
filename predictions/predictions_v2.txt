@@ -1,0 +1,16 @@
+# Pre-registered 2026-11-27 (before any new run). Refit on 130 certified sizes n>=1000 up to 19840.
+# A: free constant  side = 0.416846 n +0.674  (rms 0.596)
+# B: 5/12 + sqrt    side = 5n/12 -0.198 +0.0291 sqrt(n)  (rms 0.605)
+# side is an even integer; residue-class jitter about +-1. A and B differ by ~1 cell at 24576 and ~2 at 32768.
+# n  A_pred  B_pred  5n/12
+16384 6830.28 6830.20 6826.67
+20480 8537.68 8537.30 8533.33
+24576 10245.08 10244.37 10240.00
+28672 11952.48 11951.40 11946.67
+32768 13659.88 13658.41 13653.33
+
+# k1 test (pre-registered by the evening Verifier, 25 Nov, before these sizes were analysed):
+# k1 = (1/2 - j1)/d1 measured on the square corner cascade (method of sqana.py / xm2.py).
+# H_1/n  (lambda ~ 0.5199, k1_inf ~ 0.5826): k1 ~ 0.5822 at n = 16000-24000, levelling off; d2/d1 coming down.
+# H_log  (lambda = 13/25 with slow log drift): k1 >= 0.5825 and still rising towards 7/12 = 0.58333.
+# Earlier bins: 0.5733 (400-800), 0.5769 (800-1400), 0.5810 (2100-4200), 0.5819 (4200-10240).

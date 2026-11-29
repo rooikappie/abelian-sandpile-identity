@@ -1,0 +1,5 @@
+Depth-3 exclusion of lam=13/25 (exact), code hash 8fde3dab56505fa1 (see CODE_SHA256.txt)
+lam=13/25 depth=3 results=8 proved_boxes=8 unproved_boxes=0 gaps=0 code_hashes={'8fde3dab56505fa1'}
+*** PROVED: the depth-3 system is infeasible at lam=13/25 (under the model assumptions; root rule ASSUMED) ***
+lam=13/25 depth=3 results=8 proved_boxes=8 unproved_boxes=0 gaps=0 code_hashes={'8fde3dab56505fa1'}
+*** PROVED: the depth-3 system is infeasible at lam=13/25 (under the model assumptions; root rule NOT assumed: both branches excluded) ***

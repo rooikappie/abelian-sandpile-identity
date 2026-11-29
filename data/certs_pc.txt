@@ -1,0 +1,40 @@
+24576 qs KILLED by Claude Code at 2026-11-25 22:46:05 (burn round ~2000 of an estimated >20000 needed; cannot finish by 07:00)
+18080 qs=ok burnfull=ok side=7538 2026-11-25 23:04:45
+12960 qs=ok burnfull=ok side=5404 2026-11-25 23:29:35
+12800 qs=ok burnfull=ok side=5336 2026-11-25 23:35:00
+19200 qs=ok burnfull=ok side=8004 2026-11-26 00:08:35
+19040 qs=ok burnfull=ok side=7938 2026-11-26 00:09:44
+12640 qs=ok burnfull=ok side=5270 2026-11-26 00:10:28
+19680 qs=ok burnfull=ok side=8204 2026-11-26 01:07:41
+18560 qs=ok burnfull=ok side=7738 2026-11-26 01:09:21
+18880 qs=ok burnfull=ok side=7870 2026-11-26 01:17:21
+19360 qs=ok burnfull=ok side=8070 2026-11-26 01:33:14
+19840 qs=ok burnfull=ok side=8270 2026-11-26 02:24:59
+19520 qs=ok burnfull=ok side=8138 2026-11-26 02:53:33
+17920 qs=ok burnfull=ok side=7470 2026-11-26 03:32:59
+17120 qs=ok burnfull=ok side=7136 2026-11-26 03:52:06
+12000 qs=ok burnfull=ok side=5004 2026-11-26 04:03:01
+18720 qs=ok burnfull=ok side=7804 2026-11-26 04:10:53
+18400 qs=ok burnfull=ok side=7670 2026-11-26 04:14:25
+12160 qs=ok burnfull=ok side=5070 2026-11-26 04:28:43
+12480 qs=ok burnfull=ok side=5204 2026-11-26 04:55:39
+12320 qs=ok burnfull=ok side=5136 2026-11-26 04:58:19
+17440 qs=ok burnfull=ok side=7270 2026-11-26 05:06:48
+17280 qs=ok burnfull=ok side=7204 2026-11-26 05:08:43
+17600 qs=ok burnfull=ok side=7338 2026-11-26 05:13:46
+13120 qs=ok burnfull=ok side=5470 2026-11-26 05:17:41
+17760 qs=ok burnfull=ok side=7404 2026-11-26 05:19:33
+13280 qs=ok burnfull=ok side=5536 2026-11-26 05:27:37
+16960 qs=ok burnfull=ok side=7070 2026-11-26 05:28:43
+13440 qs=ok burnfull=ok side=5604 2026-11-26 05:29:06
+13600 qs=ok burnfull=ok side=5670 2026-11-26 05:34:49
+18240 qs=ok burnfull=ok side=7604 2026-11-26 05:44:58
+14240 qs=ok burnfull=ok side=5936 2026-11-26 06:15:48
+13920 qs=ok burnfull=ok side=5802 2026-11-26 06:15:51
+13760 qs=ok burnfull=ok side=5736 2026-11-26 06:21:03
+14080 qs=ok burnfull=ok side=5870 2026-11-26 06:24:56
+16384 qs=ok burnfull=ok side=6830 2026-11-27 22:30:24 (weekend chain)
+20480 qs=ok burnfull=ok side=8538 2026-11-27 23:19:13 (weekend chain)
+24576 qs=ok burnfull=ok side=10244 2026-11-28 01:05:36 (weekend chain; line added by hand 01:10: the driver's duplicate check had matched the old KILLED line — certificates: weekend/run/logs/qs_24576.log, bf_24576.log)
+28672 qs=ok burnfull=ok side=11952 2026-11-28 11:39:53 (weekend chain)
+32768 qs=ok burnfull=ok side=13660 2026-11-28 15:12:07 (weekend chain)
